@@ -7,9 +7,7 @@
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
 export default defineConfig({
-  // Vercel builds this frontend as a Nitro deployment. Lovable's preview
-  // environment can still override this preset for its own Cloudflare build.
-  nitro: { preset: "vercel" },
+  nitro: { preset: "netlify" },
   tanstackStart: {
     server: { entry: "server" },
   },
