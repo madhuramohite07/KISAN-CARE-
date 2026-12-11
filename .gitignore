@@ -1,0 +1,36 @@
+﻿# Dependencies
+node_modules/
+
+# Build & platform output
+dist/
+dist-ssr/
+.output/
+.vinxi/
+.vercel/
+.tanstack/
+.nitro/
+.wrangler/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+.dev.vars
+
+# Local SQLite database
+backend/kisan_care.db
+backend/kisan_care.db-shm
+backend/kisan_care.db-wal
+*.db
+*.db-shm
+*.db-wal
+
+# Logs & OS
+logs/
+*.log
+npm-debug.log*
+.DS_Store
+
+# Editor local settings
+.vscode/*
+!.vscode/extensions.json

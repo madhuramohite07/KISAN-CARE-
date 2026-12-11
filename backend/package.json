@@ -1,0 +1,31 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Kisan Care backend API powered by Neon Postgres, Visual Crossing Weather, and Gemini AI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "setup-db": "node setup-db.js",
+    "test:db": "node test-db.js",
+    "test:api": "node test-api.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2",
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^13.2.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^7.4.0",
+    "helmet": "^8.0.0",
+    "ipaddr.js": "^1.9.1",
+    "jose": "^6.3.0",
+    "pg": "^8.23.1",
+    "zod": "^4.6.7"
+  }
+}
